@@ -1,0 +1,30 @@
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
+
+name: 'PR Size Warning Labeler'
+description: 'Labels PRs based on size (LOC).'
+author: 'Anzul Aqeel'
+inputs:
+  token:
+    description: 'GitHub Token'
+    required: true
+    default: '${{ github.token }}'
+  xs_max_lines:
+    description: 'Max lines for XS'
+    default: '10'
+  s_max_lines:
+    description: 'Max lines for S'
+    default: '100'
+  m_max_lines:
+    description: 'Max lines for M'
+    default: '500'
+  l_max_lines:
+    description: 'Max lines for L'
+    default: '1000'
+runs:
+  using: 'node16'
+  main: 'index.js'
+branding:
+  icon: 'bar-chart-2'
+  color: 'yellow'
+
+# Developed for Anunzio International by Anzul Aqeel. Contact +971545822608 or +971585515742. Linkedin Profile: linkedin.com/in/anzulaqeel
